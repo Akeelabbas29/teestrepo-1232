@@ -1,0 +1,12 @@
+# Example Terraform variables
+# Copy this file to terraform.tfvars and customize as needed
+
+aws_region    = "us-east-1"
+project_name  = "enrealm-sample"
+environment   = "dev"
+instance_type = "t2.micro"
+
+# Sensitive variables (optional)
+# These will be encrypted and stored securely in Enrealm
+# db_password = "your-secure-database-password"
+# api_key     = "your-api-key-here"
